@@ -1,7 +1,7 @@
 # Seed Specification Language
 
 [![Project Status: Language Design](https://img.shields.io/badge/Project%20Status-Language%20Design-blue.svg)]()
-[![License](https://img.shields.io/badge/license-Dual%20GPL%2FCommercial-blue.svg)](LICENSE.md)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Documentation Status](https://img.shields.io/badge/docs-latest-brightgreen.svg)]()
 
 Seed Spec is an AI-native language that generates production-ready applications from simple specifications. Write what you want, get working software.
@@ -161,16 +161,8 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for:
 
 ## 📄 License
 
-- **Open Source**: [GNU GPL v3.0](LICENSE-GPL.md)
-  - Free for personal and open source use
-  - Modifications must be shared
-  - Commercial use requires license
-
-- **Commercial License**
-  - Coming soon
-  - Priority support
-  - Private modifications
-  - Enterprise features
+The Seed Specification Language, its documentation, and the code in this repository
+are licensed under the [Apache License, Version 2.0](LICENSE).
 
 ## 📱 Contact & Support
 
